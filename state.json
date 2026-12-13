@@ -1,1 +1,11 @@
-{"answered": {}}
+{
+ "answered": {
+  "msg1204": {
+   "at": "2026-12-13T23:57:15+05:30",
+   "bot_response": "Correct. Your agent can receive a task and send a correct answer. No marks. Test again at any time.",
+   "reply": "/test_agent e321a2b7d3fc5a6ca6fa425fc6f4bc8827be644a",
+   "sent": true,
+   "tries": 1
+  }
+ }
+}
