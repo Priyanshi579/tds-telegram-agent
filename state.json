@@ -13,6 +13,13 @@
    "reply": "/test_agent e321a2b7d3fc5a6ca6fa425fc6f4bc8827be644a",
    "sent": true,
    "tries": 1
+  },
+  "msg1314": {
+   "at": "2026-12-15T11:04:00+05:30",
+   "bot_response": "Correct. Your agent can receive a task and send a correct answer. No marks. Test again at any time.",
+   "reply": "/test_agent 71bd0240ec3c741e1025ad24db5a16254f0f9f07",
+   "sent": true,
+   "tries": 1
   }
  }
 }
